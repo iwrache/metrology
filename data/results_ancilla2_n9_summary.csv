@@ -1,0 +1,3 @@
+num_ancilla,n_layers,a,mean_F,std_F,theoretical_QFI,num_seeds
+2,9,0.0,80.59639621491125,0.3476025338882978,81,100
+Total execution time: 40661.54 seconds

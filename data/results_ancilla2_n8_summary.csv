@@ -1,0 +1,2 @@
+num_ancilla,n_layers,a,mean_F,std_F,theoretical_QFI,num_seeds
+2,8,0.0,63.821470521570944,0.1776731673324031,64,100
